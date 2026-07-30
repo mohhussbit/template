@@ -1,0 +1,89 @@
+{
+  "expo": {
+    "name": "Template",
+    "slug": "template",
+    "owner": "mohhussbit",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/android-icon-foreground.png",
+    "scheme": "template",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.mohhussbit.template",
+      "icon": "./assets/expo.icon",
+      "googleServicesFile": "./GoogleService-Info.plist",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "package": "com.mohhussbit.template",
+      "softwareKeyboardLayoutMode": "pan",
+      "googleServicesFile": "./google-services.json",
+      "adaptiveIcon": {
+        "backgroundColor": "#2fc219",
+        "backgroundImage": "./assets/images/android-icon-background.png",
+        "foregroundImage": "./assets/images/android-icon-foreground.png",
+        "monochromeImage": "./assets/images/android-icon-monochrome.png"
+      }
+    },
+    "updates": {
+      "enabled": true,
+      "url": "https://u.expo.dev/e043e157-97dd-4185-a931-f550b7dbc68a",
+      "enableBsdiffPatchSupport": true,
+      "assetPatternsToBeBundled": [
+        "assets/fonts/**/*",
+        "assets/images/**/*",
+        "assets/icons/**/*",
+        "assets/lottie/**/*",
+        "assets/sounds/**/*"
+      ]
+    },
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "e043e157-97dd-4185-a931-f550b7dbc68a"
+      }
+    },
+    "plugins": [
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/splash-icon.png",
+          "imageWidth": 76,
+          "backgroundColor": "#ffffff",
+          "dark": {
+            "image": "./assets/images/splash-icon.png",
+            "backgroundColor": "#000000"
+          }
+        }
+      ],
+      [
+        "expo-dev-client",
+        {
+          "launchMode": "most-recent",
+          "defaultLaunchURL": "http://localhost:8081",
+          "android": {
+            "defaultLaunchURL": "http://10.0.0.2:8081"
+          }
+        }
+      ],
+      [
+        "@sentry/react-native/expo",
+        {
+          "url": "https://sentry.io/",
+          "project": "template",
+          "organization": "mohhussbit"
+        }
+      ],
+      "expo-router",
+      "expo-font"
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    }
+  }
+}
